@@ -1,0 +1,1041 @@
+<!doctype html>
+<html lang="en">
+<head>  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>RideExpress — Transport Reservation and Payment System</title>
+  <meta name="description" content="RideExpress is a web and mobile-based transport reservation and payment system for commuters, drivers, and transport operators in Bulacan." />
+
+  <link rel="icon" type="image/png" href="logo-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800;9..144,900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="RideExpress home">
+        <img class="brand-mark" src="logo.png" alt="" />
+        <span class="brand-text">Ride<em>Express</em></span>
+      </a>
+
+      <nav class="links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#scope">Scope</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-solid" href="#download">
+          <span>Download</span>
+          <svg viewBox="0 0 16 16" fill="none" width="14" height="14">
+            <path d="M3 8h10m-4-4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#technology">Technology</a>
+      <a href="#scope">Scope</a>
+      <a href="#team">Team</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-solid" href="#download">Download App</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="hero">
+    <video class="hero-bg-video" autoplay muted loop playsinline>
+  <source src="hero.mp4" type="video/mp4">
+</video>
+    <div class="container hero-grid">
+      <section class="hero-left">
+        <div class="pill" data-reveal>
+          <span class="pulse"></span>
+          <span>Web and Mobile-Based System · Bulacan</span>
+        </div>
+
+        <h1 data-reveal>
+          Book rides.<br/>
+          <span class="accent">Pay cashless.</span><br/>
+          <span class="italic">Travel easier.</span>
+        </h1>
+
+        <p class="sub" data-reveal>
+          RideExpress is a transport reservation and payment system designed for commuters,
+          drivers, and transport operators in Bulacan. It provides ride booking, vehicle rental,
+          e-ticket generation, GPS tracking, and secure cashless payment in one platform.
+        </p>
+
+        <div class="cta" data-reveal>
+          <a class="btn btn-solid btn-lg" href="#download">
+            <span>Get the App</span>
+            <svg viewBox="0 0 16 16" fill="none" width="14" height="14">
+              <path d="M3 8h10m-4-4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#features">See Features</a>
+        </div>
+
+        <div class="stats" data-reveal>
+          <div class="stat">
+            <div class="stat-num">E-ticket</div>
+            <div class="stat-label">Digital ride confirmation</div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-num">GPS</div>
+            <div class="stat-label">Real-time tracking</div>
+          </div>
+
+          <div class="stat">
+            <div class="stat-num">Pay</div>
+            <div class="stat-label">Cashless payment</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="hero-right" data-reveal>
+        <div class="phone-wrap">
+          <div class="phone-glow" aria-hidden="true"></div>
+
+          <div class="phone">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-status">
+                <span>9:41</span>
+                <div class="status-icons">
+                  <span class="dot-tiny"></span><span class="dot-tiny"></span><span class="dot-tiny"></span>
+                </div>
+              </div>
+
+              <div class="mock-header">
+                <div>
+                  <div class="mock-greeting">Good evening</div>
+                  <div class="mock-name">Where to, Maria?</div>
+                </div>
+                <div class="mock-avatar">M</div>
+              </div>
+
+              <div class="mock-card">
+                <div class="mock-row">
+                  <span class="badge badge-pickup"><span class="bdot"></span></span>
+                  <div class="mock-line-wrap">
+                    <div class="mock-label">Pickup</div>
+                    <div class="mock-text">Malolos, Bulacan</div>
+                  </div>
+                </div>
+
+                <div class="mock-divider"></div>
+
+                <div class="mock-row">
+                  <span class="badge badge-dropoff"><span class="bdot"></span></span>
+                  <div class="mock-line-wrap">
+                    <div class="mock-label">Dropoff</div>
+                    <div class="mock-text">SM City Baliwag</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mock-map">
+                <svg viewBox="0 0 240 140" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="route" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#643BB7"/>
+                      <stop offset="100%" stop-color="#A685F0"/>
+                    </linearGradient>
+                  </defs>
+
+                  <path d="M0 100 Q 40 60, 80 80 T 160 50 T 240 30"
+                    stroke="url(#route)"
+                    stroke-width="3"
+                    fill="none"
+                    stroke-linecap="round"
+                    stroke-dasharray="6 4">
+                    <animate attributeName="stroke-dashoffset" from="0" to="-20" dur="1.4s" repeatCount="indefinite"/>
+                  </path>
+
+                  <circle cx="0" cy="100" r="4" fill="#643BB7"/>
+                  <circle cx="240" cy="30" r="4" fill="#A685F0"/>
+                </svg>
+
+                <div class="map-eta">
+                  <div class="eta-num">12</div>
+                  <div class="eta-unit">min</div>
+                </div>
+              </div>
+
+              <button class="mock-btn" type="button">
+                <span>Request Booking</span>
+                <svg viewBox="0 0 16 16" fill="none" width="14" height="14">
+                  <path d="M3 8h10m-4-4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="float-card float-card-1">
+           <div class="fc-icon">
+                <img src="message.png" alt="Message Icon">
+            </div>
+            <div>
+              <div class="fc-num">E-Ticket</div>
+              <div class="fc-label">Sent via email</div>
+            </div>
+          </div>
+
+          <div class="float-card float-card-2">
+            <div class="fc-pulse"><span></span></div>
+            <div>
+              <div class="fc-num">Live</div>
+              <div class="fc-label">Driver tracking</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Ride booking</span><span>·</span>
+        <span>Vehicle rental</span><span>·</span>
+        <span>Cashless payment</span><span>·</span>
+        <span>E-ticket</span><span>·</span>
+        <span>Admin dashboard</span><span>·</span>
+        <span>Firebase</span><span>·</span>
+        <span>Google Maps API</span><span>·</span>
+        <span>PayMongo</span><span>·</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- About -->
+  <section id="about" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">01 — About</div>
+        <h2>About <span class="italic">RideExpress</span></h2>
+        <p>
+          RideExpress was created to help improve transportation services in Bulacan by shifting
+          from manual booking and cash-based payment into a more organized digital platform.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">👥</div>
+          <h3>For Commuters</h3>
+          <p>Passengers can book rides, rent vehicles, receive e-tickets, and pay using digital methods.</p>
+        </article>
+
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">🏍️</div>
+          <h3>For Drivers</h3>
+          <p>Drivers can register, receive ride requests, accept bookings, and manage trip updates.</p>
+        </article>
+
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">📊</div>
+          <h3>For Administrators</h3>
+          <p>Admins can monitor users, bookings, payments, transactions, and reports using a dashboard.</p>
+        </article>
+
+        <!-- Vision and Mission -->
+<div class="vision-mission">
+
+  <div class="vm-card">
+    <div class="vm-icon">👁️</div>
+
+    <h3>Vision</h3>
+
+    <p>
+      RideExpress envisions becoming a trusted and innovative
+      transport reservation platform that provides safe,
+      reliable, and accessible transportation services for
+      commuters and drivers in Bulacan through modern digital technology.
+    </p>
+  </div>
+
+  <div class="vm-card">
+    <div class="vm-icon">🎯</div>
+
+    <h3>Mission</h3>
+
+    <p>
+      RideExpress aims to simplify transportation services by
+      providing efficient ride booking, vehicle rental,
+      electronic ticketing, cashless payment, and real-time tracking
+      while improving convenience, accessibility, and user satisfaction
+      for commuters, drivers, and transport operators.
+    </p>
+  </div>
+
+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">02 — Features</div>
+        <h2>System <span class="italic">features</span></h2>
+        <p>RideExpress combines booking, payment, ticketing, tracking, and management in one platform.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">📍</div>
+          <h3>Ride Booking</h3>
+          <p>Passengers can book rides, choose pickup and drop-off locations, and receive booking confirmation.</p>
+          <ul class="bullets">
+            <li>Pickup and destination input</li>
+            <li>Reservation confirmation</li>
+          </ul>
+        </article>
+
+        <article class="card feature-card feature-card-featured" data-reveal>
+          <div class="feature-icon">🎫</div>
+          <h3>E-Ticket Verification</h3>
+          <p>The system generates digital tickets sent through email for secure and convenient ride confirmation.</p>
+          <ul class="bullets">
+            <li>Email ticket generation</li>
+            <li>Contactless verification</li>
+          </ul>
+        </article>
+
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">💳</div>
+          <h3>Cashless Payment</h3>
+          <p>RideExpress supports cashless payment through e-wallets and bank cards using secure payment gateway integration.</p>
+          <ul class="bullets">
+            <li>PayMongo integration</li>
+            <li>E-wallet payment</li>
+            <li>Debit and credit card support</li>
+          </ul>
+        </article>
+
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">🚗</div>
+          <h3>Vehicle Rental</h3>
+          <p>Users can rent vehicles around Luzon for selected days depending on available schedules and vehicle options.</p>
+          <ul class="bullets">
+            <li>Vehicle selection</li>
+            <li>Schedule checking</li>
+            <li>Rental confirmation</li>
+          </ul>
+        </article>
+
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">🗺️</div>
+          <h3>GPS Tracking</h3>
+          <p>Google Maps API helps provide route mapping, live location, and navigation support for trips.</p>
+          <ul class="bullets">
+            <li>Live location</li>
+            <li>Route navigation</li>
+            <li>Trip monitoring</li>
+          </ul>
+        </article>
+
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">🧾</div>
+          <h3>Admin Dashboard</h3>
+          <p>Operators and admins can monitor reservations, payments, users, drivers, and transaction reports.</p>
+          <ul class="bullets">
+            <li>User management</li>
+            <li>Payment monitoring</li>
+            <li>Report generation</li>
+          </ul>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Objectives -->
+  <section id="objectives" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">03 — Objectives</div>
+        <h2>Project <span class="italic">objectives</span></h2>
+        <p>These are the main goals of the RideExpress system.</p>
+      </div>
+
+      <div class="flow-card" data-reveal>
+        <ol class="steps">
+          <li>
+            <span class="step-num">01</span>
+            <div>
+              <b>Develop ride booking and vehicle rental</b>
+              <span>Create an easy way for users to book rides, rent vehicles, and register as drivers.</span>
+            </div>
+          </li>
+
+          <li>
+            <span class="step-num">02</span>
+            <div>
+              <b>Provide secure electronic ticketing</b>
+              <span>Generate e-tickets sent through email for contactless and verifiable boarding.</span>
+            </div>
+          </li>
+
+          <li>
+            <span class="step-num">03</span>
+            <div>
+              <b>Integrate cashless payment</b>
+              <span>Support payment gateways such as PayMongo, e-wallets, and bank cards.</span>
+            </div>
+          </li>
+
+          <li>
+            <span class="step-num">04</span>
+            <div>
+              <b>Add booking management</b>
+              <span>Allow cancellation and rebooking to give users more control over reservations.</span>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">04 — How it works</div>
+        <h2>Simple flow for <span class="italic">each user</span></h2>
+        <p>The system is designed for commuters, drivers, and administrators.</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="flow-card" data-reveal>
+          <div class="flow-header">
+            <span class="flow-tag">Passenger</span>
+            <h3>Commuter Flow</h3>
+          </div>
+
+          <ol class="steps">
+            <li><span class="step-num">01</span><div><b>Register or Login</b><span>Create an account and access the system.</span></div></li>
+            <li><span class="step-num">02</span><div><b>Book or Rent</b><span>Select ride, vehicle, schedule, and destination.</span></div></li>
+            <li><span class="step-num">03</span><div><b>Pay and Receive Ticket</b><span>Complete payment and receive an e-ticket through email for ride confirmation.</span></div></li>
+          </ol>
+        </div>
+
+        <div class="flow-card" data-reveal>
+          <div class="flow-header">
+            <span class="flow-tag">Driver</span>
+            <h3>Driver Flow</h3>
+          </div>
+
+          <ol class="steps">
+            <li><span class="step-num">01</span><div><b>Driver Registration</b><span>Submit required details and wait for approval.</span></div></li>
+            <li><span class="step-num">02</span><div><b>Accept Requests</b><span>View and accept ride requests from passengers.</span></div></li>
+            <li><span class="step-num">03</span><div><b>Update Trip Status</b><span>Navigate, complete trips, and update booking status.</span></div></li>
+          </ol>
+        </div>
+
+        <div class="flow-card" data-reveal>
+          <div class="flow-header">
+            <span class="flow-tag">Admin</span>
+            <h3>Admin Flow</h3>
+          </div>
+
+          <ol class="steps">
+            <li><span class="step-num">01</span><div><b>Access Dashboard</b><span>Login to monitor platform operations.</span></div></li>
+            <li><span class="step-num">02</span><div><b>Manage Records</b><span>Monitor users, bookings, vehicles, and transactions.</span></div></li>
+            <li><span class="step-num">03</span><div><b>Generate Reports</b><span>Create reports for records and system monitoring.</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SDG -->
+  <section id="sdg" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">06 — SDG Alignment</div>
+        <h2>Supporting sustainable <span class="italic">development</span></h2>
+        <p>RideExpress supports innovation, organized transportation, and digital work opportunities.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">🏗️</div>
+          <h3>SDG 9</h3>
+          <p>Industry, Innovation, and Infrastructure through a digital transport platform.</p>
+        </article>
+
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">🏙️</div>
+          <h3>SDG 11</h3>
+          <p>Sustainable Cities and Communities by supporting safer and organized transportation.</p>
+        </article>
+
+        <article class="card feature-card" data-reveal>
+          <div class="feature-icon">💼</div>
+          <h3>SDG 8</h3>
+          <p>Decent Work and Economic Growth by helping local transport services adopt digital tools.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- Scope -->
+  <section id="scope" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">07 — Scope and Limitations</div>
+        <h2>Project <span class="italic">coverage</span></h2>
+        <p>This section summarizes where and how the system is intended to be used.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="flow-card" data-reveal>
+          <div class="flow-header">
+            <span class="flow-tag">Scope</span>
+            <h3>Included in the System</h3>
+          </div>
+
+          <ol class="steps">
+            <li><span class="step-num">01</span><div><b>Ride booking</b><span>Users can book rides within Bulacan.</span></div></li>
+            <li><span class="step-num">02</span><div><b>Vehicle rental</b><span>Users can rent vehicles for selected days.</span></div></li>
+            <li><span class="step-num">03</span><div><b>Digital ticketing</b><span>The system generates e-tickets sent through email for booking verification.</span></div></li>
+            <li><span class="step-num">04</span><div><b>Cashless payment</b><span>Supports e-wallets, debit cards, and credit cards.</span></div></li>
+          </ol>
+        </div>
+
+        <div class="flow-card" data-reveal>
+          <div class="flow-header">
+            <span class="flow-tag">Limitations</span>
+            <h3>System Limitations</h3>
+          </div>
+
+          <ol class="steps">
+            <li><span class="step-num">01</span><div><b>Android only</b><span>The mobile app is designed for Android devices only.</span></div></li>
+            <li><span class="step-num">02</span><div><b>Ride booking within Bulacan</b><span>Ride booking services are limited to selected areas within Bulacan.</span></div></li>
+            <li><span class="step-num">03</span><div><b>Vehicle rental around Luzon</b><span>Vehicle rental services are available for selected trips and schedules around Luzon.</span></div></li>
+            <li><span class="step-num">04</span><div><b>Internet required</b><span>The system needs stable internet connection for booking, payment, and tracking.</span></div></li>
+            <li><span class="step-num">05</span><div><b>Approved drivers only</b><span>Only registered and approved drivers can provide services.</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots -->
+  <section id="screens" class="section section-alt">
+
+  <div class="container">
+
+    <div class="section-head">
+      <div class="kicker">09 — Gallery</div>
+
+      <h2>
+        The app, up <span class="italic">close</span>.
+      </h2>
+
+      <p>
+        Actual screenshots from the RideExpress mobile and admin system.
+      </p>
+    </div>
+
+    <div class="screens-grid">
+
+      <!-- SCREEN 1 -->
+      <div class="screen-card" data-reveal>
+
+        <div class="screen-title">
+        Home
+        </div>
+
+        <div class="phone-frame">
+
+        <div class="phone-notch"></div>
+
+        <img src="home.jpg" alt="Home Screen" class="screen-img">
+
+</div>
+
+      </div>
+
+      <!-- SCREEN 2 -->
+      <div class="screen-card" data-reveal>
+
+        <div class="screen-title">
+        Booking
+        </div>
+
+        <div class="phone-frame">
+
+       <div class="phone-notch"></div>
+
+  <img
+    src="booking.jpg"
+    alt="booking Screen"
+    class="screen-img">
+
+</div>
+
+      </div>
+
+      <!-- SCREEN 3 -->
+      <div class="screen-card" data-reveal>
+
+        <div class="screen-title">
+        Driver
+        </div>
+
+        <div class="phone-frame">
+
+      <div class="phone-notch"></div>
+
+     <img
+       src="driver.jpg"
+        alt="driver Screen"
+       class="screen-img">
+
+</div>
+
+      </div>
+
+      <!-- SCREEN 4 -->
+      <div class="screen-card" data-reveal>
+
+        <div class="screen-title">
+        Admin
+        </div>
+
+        <div class="phone-frame">
+
+  <div class="phone-notch"></div>
+
+  <img
+    src="admin.jpg"
+    alt="admin Screen"
+    class="screen-img">
+
+</div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- Team -->
+  <section id="team" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="kicker">10 — The Team</div>
+        <h2>Developed by <span class="italic">BSIT students</span></h2>
+        <p>RideExpress is an undergraduate thesis project from Baliuag University.</p>
+      </div>
+
+      <div class="grid-3">
+
+  <div class="team-card" data-reveal>
+    <div class="team-photo-wrap">
+      <img src="aaron.jpg" alt="Dela Cruz, Aaron DM." class="team-photo">
+    </div>
+
+    <h3>Dela Cruz, Aaron DM.</h3>
+
+    <p class="role">Researcher</p>
+
+    <p class="team-bio">
+      Responsible for system development, system testing, documentation.
+    </p>
+  </div>
+
+  <div class="team-card" data-reveal>
+    <div class="team-photo-wrap">
+      <img src="ericson.jpg" alt="Dela Cruz, John Ericson G." class="team-photo">
+    </div>
+
+    <h3>Dela Cruz, John Ericson G.</h3>
+
+    <p class="role">Developer</p>
+
+    <p class="team-bio">
+      Responsible for system development, coding,
+      implementation, and backend integration.
+    </p>
+  </div>
+
+  <div class="team-card" data-reveal>
+    <div class="team-photo-wrap">
+      <img src="lovely.png" alt="Rusco, Lovely F." class="team-photo">
+    </div>
+
+    <h3>Rusco, Lovely F.</h3>
+
+    <p class="role">Researcher</p>
+
+    <p class="team-bio">
+      Responsible for research, documentation,
+      design support, and system evaluation.
+    </p>
+  </div>
+
+  <div class="team-card" data-reveal>
+    <div class="team-photo-wrap">
+      <img src="joy.png" alt="Sarmiento, Edlene Joy V." class="team-photo">
+    </div>
+
+    <h3>Sarmiento, Edlene Joy V.</h3>
+
+    <p class="role">Developer</p>
+
+    <p class="team-bio">
+      Responsible for system development,
+      coding, testing, and implementation support.
+    </p>
+  </div>
+
+</div>
+  </section>
+
+  <!-- Download -->
+<section id="download" class="cta-band">
+
+  <div class="container">
+
+    <div class="cta-band-inner">
+
+      <!-- TEXT -->
+      <div class="cta-band-text">
+
+        <div class="kicker kicker-light">
+          Get started
+        </div>
+
+        <h2>
+          Ready to try
+          <span class="italic">RideExpress?</span>
+        </h2>
+
+        <p>
+          Download the APK and experience RideExpress on your Android device.
+          iOS version will be available soon.
+        </p>
+
+      </div>
+
+      <!-- BUTTONS -->
+      <div class="download-buttons">
+
+        <!-- ANDROID -->
+        <a
+          href="https://drive.google.com/file/d/1TVLYFkSEPbt5Og_LzCzeDdq9QD2Ol4TS/view"
+          target="_blank"
+          class="store-btn android-btn">
+
+          <img
+            src="android.png"
+            alt="Android">
+
+          <div>
+
+            <span>
+              Get it on
+            </span>
+
+            <strong>
+              Android
+            </strong>
+
+          </div>
+
+        </a>
+
+        <!-- IOS -->
+       <a href="#" class="store-btn ios-btn">
+
+  <img
+    src="ios.png"
+    alt="iOS">
+
+  <div>
+
+    <span>
+      Coming Soon on
+    </span>
+
+    <strong>
+      iOS
+    </strong>
+
+  </div>
+
+</a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+ <!-- Contact -->
+<section id="contact" class="section">
+
+  <div class="container">
+
+    <div class="section-head">
+
+      <div class="kicker">
+        11 — Contact
+      </div>
+
+      <h2>
+        Let's <span class="italic">talk.</span>
+      </h2>
+
+      <p>
+        For inquiries, collaboration, or project review.
+      </p>
+
+    </div>
+
+    <div class="contact">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-card" data-reveal>
+
+        <h3>Project Information</h3>
+
+        <ul class="contact-list">
+
+          <li>
+            <span class="contact-label">Project</span>
+
+            <span class="contact-value">
+              RideExpress Transport Reservation and Payment System
+            </span>
+          </li>
+
+          <li>
+            <span class="contact-label">School</span>
+
+            <span class="contact-value">
+              Baliuag University
+            </span>
+          </li>
+
+          <li>
+            <span class="contact-label">Course</span>
+
+            <span class="contact-value">
+              Bachelor of Science in Information Technology
+            </span>
+          </li>
+
+          <li>
+            <span class="contact-label">Location</span>
+
+            <span class="contact-value">
+              Bulacan, Philippines
+            </span>
+          </li>
+
+          <li>
+            <span class="contact-label">Email</span>
+
+            <span class="contact-value">
+              rideexpressbulacan@gmail.com
+            </span>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <form
+        class="contact-form"
+        action="https://api.web3forms.com/submit"
+        method="POST"
+        data-reveal>
+
+        <h3>Send a message</h3>
+
+        <!-- WEB3FORMS ACCESS KEY -->
+        <input
+          type="hidden"
+          name="access_key"
+          value="503a60aa-7b6a-407b-9b27-48d500e97639">
+
+        <!-- OPTIONAL -->
+        <input
+          type="hidden"
+          name="subject"
+          value="RideExpress Website Message">
+
+        <input
+          type="hidden"
+          name="redirect"
+          value="https://rideexpress.vercel.app/#contact">
+
+        <!-- NAME -->
+        <label>
+
+          <span>Name</span>
+
+          <input
+            type="text"
+            name="name"
+            required
+            placeholder="Juan Dela Cruz">
+
+        </label>
+
+        <!-- EMAIL -->
+        <label>
+
+          <span>Email</span>
+
+          <input
+            type="email"
+            name="email"
+            required
+            placeholder="you@email.com">
+
+        </label>
+
+        <!-- MESSAGE -->
+        <label>
+
+          <span>Message</span>
+
+          <textarea
+            name="message"
+            required
+            rows="5"
+            placeholder="Write your message..."></textarea>
+
+        </label>
+
+        <!-- BUTTON -->
+        <button
+          class="btn btn-solid btn-lg"
+          type="submit">
+
+          <span>Send Message</span>
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="brand-mark" src="logo-icon.png" alt="" />
+        <span class="brand-text">Ride<em>Express</em></span>
+      </div>
+
+      <p class="footer-copy">
+        © <span id="yr"></span> RideExpress — Web and Mobile-Based Transport Reservation and Payment System.
+      </p>
+
+      <p class="footer-muted">Undergraduate Thesis Project · Made in Bulacan</p>
+    </div>
+  </footer>
+
+  <script>
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  const nav = document.getElementById("nav");
+
+  const setNav = () => {
+    nav.classList.toggle("scrolled", window.scrollY > 16);
+  };
+
+  setNav();
+  window.addEventListener("scroll", setNav, { passive: true });
+
+  const toggle = document.getElementById("menuToggle");
+  const menu = document.getElementById("mobileMenu");
+
+  toggle.addEventListener("click", () => {
+    menu.classList.toggle("open");
+    toggle.classList.toggle("open");
+  });
+
+  menu.querySelectorAll("a").forEach((a) => {
+    a.addEventListener("click", () => {
+      menu.classList.remove("open");
+      toggle.classList.remove("open");
+    });
+  });
+
+  /* REAL SCROLL UP ANIMATION */
+  const revealElements = document.querySelectorAll("[data-reveal]");
+
+  function scrollRevealMove() {
+    const windowHeight = window.innerHeight;
+
+    revealElements.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+
+      const start = windowHeight;
+      const end = windowHeight * 0.35;
+
+      let progress = (start - rect.top) / (start - end);
+      progress = Math.min(Math.max(progress, 0), 1);
+
+      const moveY = 160 - 160 * progress;
+      const opacity = progress;
+
+      el.style.transform = `translateY(${moveY}px)`;
+      el.style.opacity = opacity;
+
+      if (progress >= 1) {
+        el.style.transform = "translateY(0)";
+        el.style.opacity = 1;
+      }
+    });
+  }
+
+  window.addEventListener("scroll", scrollRevealMove, { passive: true });
+  window.addEventListener("load", scrollRevealMove);
+  window.addEventListener("resize", scrollRevealMove);
+
+  scrollRevealMove();
+</script>
+</body>
+</html>
